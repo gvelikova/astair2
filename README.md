@@ -220,7 +220,7 @@ pre-commit downloads and builds gitleaks itself the first time it runs, so no se
 
 # Citation
 
-If you use asTair2 in your work, please cite:
+If you use astair or asTair2 in your work, please cite:
 
 > Velikova, G. V. (2020). *Development and application of computational methods to study DNA modifications* [DPhil thesis]. University of Oxford. https://doi.org/10.5287/ora-x5zmqda6d
 
